@@ -9,7 +9,7 @@ gem 'htmlbeautifier', '~> 1.4', require: false
 gem 'logger', '~> 1.7'
 gem 'rack-unreloader', '~> 2.1'
 gem 'rerun', '~> 0.14.0', require: false
-gem 'roda', '~> 3.100'
+gem 'roda', '~> 3.110'
 gem 'rubocop', '~> 1.82', require: false
 gem 'rubocop-sequel', '~> 0.4.1', require: false
 gem 'sequel', '~> 5.110'
